@@ -1,0 +1,54 @@
+﻿# =========================
+# STM32CubeIDE / Eclipse
+# =========================
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+*.launch
+.metadata/
+.settings/
+*.mxproject
+*.tmp
+
+# =========================
+# KiCad 8
+# =========================
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+*.lck
+~*.lck
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*-cache.lib
+*.dcm
+*.net
+*.xml
+
+# =========================
+# Python (Telemetry Tools)
+# =========================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# =========================
+# OS & Editors
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
